@@ -1,0 +1,7 @@
+order_id,reason
+"W8-102",vendor_paused
+"W8-103",unsupported_currency
+"W8-106",unknown_vendor
+"W8-107",invalid_refund
+"W8-108",not_settled
+"W8-111",invalid_refund

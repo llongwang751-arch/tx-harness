@@ -1,0 +1,54 @@
+{
+  "eligible": [
+    [
+      "W8-101",
+      "M-A"
+    ],
+    [
+      "W8-104",
+      "M-B"
+    ],
+    [
+      "W8-105",
+      "M-D"
+    ],
+    [
+      "W8-109",
+      "M-D"
+    ],
+    [
+      "W8-110",
+      "M-A"
+    ],
+    [
+      "W8-112",
+      "M-B"
+    ]
+  ],
+  "rejections": [
+    {
+      "order_id": "W8-102",
+      "reason": "vendor_paused"
+    },
+    {
+      "order_id": "W8-103",
+      "reason": "unsupported_currency"
+    },
+    {
+      "order_id": "W8-106",
+      "reason": "unknown_vendor"
+    },
+    {
+      "order_id": "W8-107",
+      "reason": "invalid_refund"
+    },
+    {
+      "order_id": "W8-108",
+      "reason": "not_settled"
+    },
+    {
+      "order_id": "W8-111",
+      "reason": "invalid_refund"
+    }
+  ]
+}
