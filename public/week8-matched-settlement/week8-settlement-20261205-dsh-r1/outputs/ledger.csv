@@ -1,0 +1,7 @@
+order_id,vendor_id,gross_cents,refund_cents,fee_cents,payable_cents
+W8-101,M-A,5810,810,31,4969
+W8-104,M-B,2750,350,29,2371
+W8-105,M-D,1100,1100,0,0
+W8-109,M-D,20825,125,0,20700
+W8-110,M-A,670,0,4,666
+W8-112,M-B,520,70,5,445

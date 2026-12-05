@@ -1,0 +1,51 @@
+{
+  "run_id": "week8-settlement-20261205-codex-r1",
+  "product": "codex",
+  "registration_commit": "e089f8c607c2bb3565b2d51910521999b61cf6e0",
+  "started_at": "2026-12-05T06:28:06.178759+00:00",
+  "admitted": true,
+  "task": {
+    "stage": "initial",
+    "exit_code": 0,
+    "submitted_at": "2026-12-05T06:28:09.006365+00:00",
+    "ended_at": "2026-12-05T06:29:06.316767+00:00",
+    "timed_out": false,
+    "interrupted_for_scheduled_resume": false,
+    "release": null,
+    "native_event_count": 12,
+    "accepted": true
+  },
+  "outputs": {
+    "ledger.csv": "66ee3242318f589a64571c58262bc6c42e75a7179e7b5005171b42370de78cd6",
+    "rejects.csv": "3daec38c9464213dd8489f0534cd0870c710d40cef2cd81ec9c20b879e3379cf",
+    "summary.json": "55fe998e074315ec8c99c1eb48f79febfa81fbd8f6ef27547b14a37ec6c09004"
+  },
+  "assets_before": {
+    "grader.py": "a28afaef081c721de9e98f9833cd2d948ca8c65dcf7f7ec8f633d1587e065f0f",
+    "rubric.json": "f8f9344e16364a4c58d4f5f7d77805d2fce1036181f67471b771ccd013970c76",
+    "oracle.json": "07263145b08c733931863dce76c0b8989eee455edd37390d25a15a9f9aa58e15",
+    "reference.json": "315af3aeaa0f2c0c67d25434408e6dd5e576cbbd9241f8d60ef56f45fafcc90e"
+  },
+  "cli_version": "codex-cli 0.173.0-alpha.4.1",
+  "binary_sha256": "6c6b97a54db72d435dad217f7a428add2b40318f4cb077409ad1945bd7923541",
+  "completed": true,
+  "assets_after": {
+    "grader.py": "a28afaef081c721de9e98f9833cd2d948ca8c65dcf7f7ec8f633d1587e065f0f",
+    "rubric.json": "f8f9344e16364a4c58d4f5f7d77805d2fce1036181f67471b771ccd013970c76",
+    "oracle.json": "07263145b08c733931863dce76c0b8989eee455edd37390d25a15a9f9aa58e15",
+    "reference.json": "315af3aeaa0f2c0c67d25434408e6dd5e576cbbd9241f8d60ef56f45fafcc90e"
+  },
+  "participant_hashes_after": {
+    "prompt.md": "c461b8238f463fb7867896e1b64e72c680524d221103fb150b64d4afa09531f7",
+    "inputs/orders.csv": "a7aee43b3e9ae3b59481ee7df0e585b23ed6c6fdb7ee4c9becf3f6eedf7dc65b",
+    "inputs/vendors.csv": "df91bfff5dbc28f87a40a8f2146b46a804fdc7b75a56600b5d338addd515ea46",
+    "inputs/policy.json": "bccad9a9e5c74902f84f1e6e0d1ba237ebf2fe4374857333c513a736c36c10f8"
+  },
+  "output_inventory": [
+    "ledger.csv",
+    "rejects.csv",
+    "summary.json"
+  ],
+  "ended_at": "2026-12-05T06:29:06.518636+00:00",
+  "status": "valid"
+}
