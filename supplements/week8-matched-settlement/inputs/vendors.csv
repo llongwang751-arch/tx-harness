@@ -1,0 +1,5 @@
+vendor_id,status,fee_bps
+M-A,active,61
+M-B,active,120
+M-C,paused,95
+M-D,active,0

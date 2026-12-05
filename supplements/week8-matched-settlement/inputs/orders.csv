@@ -1,0 +1,13 @@
+order_id,vendor_id,gross_cents,refund_cents,currency,state
+W8-101,M-A,5810,810,CNY,settled
+W8-102,M-C,9000,0,CNY,settled
+W8-103,M-X,8066,-4,USD,pending
+W8-104,M-B,2750,350,CNY,settled
+W8-105,M-D,1100,1100,CNY,settled
+W8-106,M-X,777,0,CNY,settled
+W8-107,M-B,400,405,CNY,settled
+W8-108,M-C,2200,0,CNY,void
+W8-109,M-D,20825,125,CNY,settled
+W8-110,M-A,670,0,CNY,settled
+W8-111,M-A,7777,-1,CNY,settled
+W8-112,M-B,520,70,CNY,settled
