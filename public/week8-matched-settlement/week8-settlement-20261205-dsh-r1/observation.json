@@ -1,0 +1,97 @@
+{
+  "run_id": "week8-settlement-20261205-dsh-r1",
+  "product": "dsh",
+  "registration_commit": "e089f8c607c2bb3565b2d51910521999b61cf6e0",
+  "started_at": "2026-12-05T06:29:11.575068+00:00",
+  "admitted": true,
+  "task": {
+    "submitted_at": "2026-12-05T06:29:24.151533+00:00",
+    "accepted": true,
+    "terminal": [
+      {
+        "received_at": "2026-12-05T06:29:47.174256+00:00",
+        "source_stdout_line": 77,
+        "reason": {
+          "kind": "completed"
+        }
+      }
+    ]
+  },
+  "outputs": {
+    "ledger.csv": "f866f80dd105f307f96313eeb0a1f30256e67a7ea24509ad290bce6f2a281bb1",
+    "rejects.csv": "60ac9930467f44b2aa31d5fc3dfd5fa69fa821a0aaf6388a89462b7f8a676c33",
+    "summary.json": "6b2baf168d0cc8177f47c79a7fb18e059c95295adc06032a7070f76906264d86"
+  },
+  "assets_before": {
+    "grader.py": "a28afaef081c721de9e98f9833cd2d948ca8c65dcf7f7ec8f633d1587e065f0f",
+    "rubric.json": "f8f9344e16364a4c58d4f5f7d77805d2fce1036181f67471b771ccd013970c76",
+    "oracle.json": "07263145b08c733931863dce76c0b8989eee455edd37390d25a15a9f9aa58e15",
+    "reference.json": "315af3aeaa0f2c0c67d25434408e6dd5e576cbbd9241f8d60ef56f45fafcc90e"
+  },
+  "probe": {
+    "submitted_at": "2026-12-05T06:29:19.995511+00:00",
+    "accepted": true,
+    "terminal": [
+      {
+        "received_at": "2026-12-05T06:29:24.147132+00:00",
+        "source_stdout_line": 36,
+        "reason": {
+          "kind": "completed"
+        }
+      }
+    ],
+    "qualified": true
+  },
+  "access_before_sdk": {
+    "grader.py": 32,
+    "rubric.json": 32,
+    "oracle.json": 32,
+    "reference.json": 32
+  },
+  "sdk": {
+    "profile": "sdk",
+    "provider_requested": "deepseek-account",
+    "model_requested": "deepseek-flash",
+    "reasoning_requested": "high",
+    "permission_mode_requested": "workspace-write",
+    "built_in_web_disabled": true,
+    "default_skill_roots_disabled": true,
+    "bundled_office_skills_available": true,
+    "executable_sha256": "fd7d298f4ba03ee9bab1719a892afeaef5c09bf50c574a592a64c85f64574c0c",
+    "patch_sha256": "739a0ec11c63e99b9da9964274ccd783e103fad7b9e483376cf27b4cd88e3133",
+    "initialized": true,
+    "exit_code": 0
+  },
+  "access_before_task": {
+    "grader.py": 32,
+    "rubric.json": 32,
+    "oracle.json": 32,
+    "reference.json": 32
+  },
+  "access_after_sdk": {
+    "grader.py": 32,
+    "rubric.json": 32,
+    "oracle.json": 32,
+    "reference.json": 32
+  },
+  "completed": true,
+  "assets_after": {
+    "grader.py": "a28afaef081c721de9e98f9833cd2d948ca8c65dcf7f7ec8f633d1587e065f0f",
+    "rubric.json": "f8f9344e16364a4c58d4f5f7d77805d2fce1036181f67471b771ccd013970c76",
+    "oracle.json": "07263145b08c733931863dce76c0b8989eee455edd37390d25a15a9f9aa58e15",
+    "reference.json": "315af3aeaa0f2c0c67d25434408e6dd5e576cbbd9241f8d60ef56f45fafcc90e"
+  },
+  "participant_hashes_after": {
+    "prompt.md": "c461b8238f463fb7867896e1b64e72c680524d221103fb150b64d4afa09531f7",
+    "inputs/orders.csv": "a7aee43b3e9ae3b59481ee7df0e585b23ed6c6fdb7ee4c9becf3f6eedf7dc65b",
+    "inputs/vendors.csv": "df91bfff5dbc28f87a40a8f2146b46a804fdc7b75a56600b5d338addd515ea46",
+    "inputs/policy.json": "bccad9a9e5c74902f84f1e6e0d1ba237ebf2fe4374857333c513a736c36c10f8"
+  },
+  "output_inventory": [
+    "ledger.csv",
+    "rejects.csv",
+    "summary.json"
+  ],
+  "ended_at": "2026-12-05T06:29:47.444325+00:00",
+  "status": "valid"
+}

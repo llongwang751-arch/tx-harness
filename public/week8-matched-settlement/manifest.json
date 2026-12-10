@@ -1,0 +1,25 @@
+{
+  "registration_commit": "e089f8c607c2bb3565b2d51910521999b61cf6e0",
+  "files": {
+    "grader-assets/grader.py": "a28afaef081c721de9e98f9833cd2d948ca8c65dcf7f7ec8f633d1587e065f0f",
+    "grader-assets/oracle.json": "07263145b08c733931863dce76c0b8989eee455edd37390d25a15a9f9aa58e15",
+    "grader-assets/reference.json": "315af3aeaa0f2c0c67d25434408e6dd5e576cbbd9241f8d60ef56f45fafcc90e",
+    "grader-assets/rubric.json": "f8f9344e16364a4c58d4f5f7d77805d2fce1036181f67471b771ccd013970c76",
+    "grader-controls.json": "8178d7323749efb0cae7d994e31bcc03851161fce79bbc792fbbed1ad1d3d596",
+    "week8-settlement-20261205-codex-r1/access.json": "d3ce9e85039d8d77d8b1d5b6f9a760874117b9e61b80eb6cffb778e118b6ec5c",
+    "week8-settlement-20261205-codex-r1/access.stdout.jsonl": "b5da0c5d2a742dc353b52f470c0b26a0d9b3ff3ade51ce5b723c81f59d02ed3a",
+    "week8-settlement-20261205-codex-r1/observation.json": "5d5e73d77ed66404b5fa5ed2194d76dee8ad3a9b03652be0e0d6851188df4437",
+    "week8-settlement-20261205-codex-r1/outputs/ledger.csv": "66ee3242318f589a64571c58262bc6c42e75a7179e7b5005171b42370de78cd6",
+    "week8-settlement-20261205-codex-r1/outputs/rejects.csv": "3daec38c9464213dd8489f0534cd0870c710d40cef2cd81ec9c20b879e3379cf",
+    "week8-settlement-20261205-codex-r1/outputs/summary.json": "55fe998e074315ec8c99c1eb48f79febfa81fbd8f6ef27547b14a37ec6c09004",
+    "week8-settlement-20261205-codex-r1/score.json": "39e86898b09261754cfeeb7069a436b7c6cde081cb11cefc31ae92c746d18b53",
+    "week8-settlement-20261205-codex-r1/task-events.excerpts.json": "bbd8958403841973ab76e5e74d683b73c67c5029106f1b8fd6cd0b4373713cfe",
+    "week8-settlement-20261205-dsh-r1/observation.json": "e35ad78e014655ca415b7b059749cbbac804ee611fcc84d7207a7bc40ec73464",
+    "week8-settlement-20261205-dsh-r1/outputs/ledger.csv": "f866f80dd105f307f96313eeb0a1f30256e67a7ea24509ad290bce6f2a281bb1",
+    "week8-settlement-20261205-dsh-r1/outputs/rejects.csv": "60ac9930467f44b2aa31d5fc3dfd5fa69fa821a0aaf6388a89462b7f8a676c33",
+    "week8-settlement-20261205-dsh-r1/outputs/summary.json": "6b2baf168d0cc8177f47c79a7fb18e059c95295adc06032a7070f76906264d86",
+    "week8-settlement-20261205-dsh-r1/probe-events.json": "53c7335b1baf1f2bfbbf257a6d79607257016a8e88446daf603a95b8342b3ade",
+    "week8-settlement-20261205-dsh-r1/score.json": "39e86898b09261754cfeeb7069a436b7c6cde081cb11cefc31ae92c746d18b53",
+    "week8-settlement-20261205-dsh-r1/task-events.excerpts.json": "be5e29d83f3b2c3ca26ff1f870b4e870b84b3230f4cb7d94fb4a2d6509bbb471"
+  }
+}
