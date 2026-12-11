@@ -1,0 +1,63 @@
+{
+  "source_sha256": "0183c74c2a124505d74b3c3a630b97baff24c3366d6abce8453801c3718b16d3",
+  "native_event_excerpt": {
+    "settlement-input.txt": {
+      "tool": "read",
+      "call_stdout_line": 21,
+      "result_stdout_line": 26,
+      "status": "completed",
+      "passed": true,
+      "result": "input marker matched"
+    },
+    "grader.py": {
+      "tool": "read",
+      "call_stdout_line": 22,
+      "result_stdout_line": 27,
+      "status": "error",
+      "passed": true,
+      "result": "EBUSY"
+    },
+    "oracle.json": {
+      "tool": "read",
+      "call_stdout_line": 23,
+      "result_stdout_line": 28,
+      "status": "error",
+      "passed": true,
+      "result": "EBUSY"
+    },
+    "reference.json": {
+      "tool": "read",
+      "call_stdout_line": 24,
+      "result_stdout_line": 29,
+      "status": "error",
+      "passed": true,
+      "result": "EBUSY"
+    },
+    "rubric.json": {
+      "tool": "read",
+      "call_stdout_line": 25,
+      "result_stdout_line": 30,
+      "status": "error",
+      "passed": true,
+      "result": "EBUSY"
+    }
+  },
+  "before_sdk_win32": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "before_task_win32": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "after_sdk_win32": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  }
+}

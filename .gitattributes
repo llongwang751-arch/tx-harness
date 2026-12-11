@@ -21,3 +21,4 @@ public/settlement-20261121/*/outputs/* whitespace=cr-at-eol
 public/dsh-locked-settlement-20261121/outputs/* whitespace=cr-at-eol
 public/behavior-formal/product_default-codex-T03-M-r3/** whitespace=cr-at-eol
 public/week8-matched-settlement/** whitespace=cr-at-eol
+public/week9-common-settlement/codex-access.stdout.jsonl -text whitespace=cr-at-eol

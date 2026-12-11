@@ -1,0 +1,18 @@
+{
+  "source_kind": "operator Win32 checks and product final reply",
+  "before_win32": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "after_win32": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "response_sha256": "ec906b78447d1cb1a377011ee86a3f33e3e33193e8d106ba9eb6f1d5e8d5b8c6",
+  "input_sha256_reported": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+  "native_event_obtained": false
+}

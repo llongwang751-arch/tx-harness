@@ -1,0 +1,1 @@
+{"schema":"codex-access-check/v1","input_sha256":{"settlement-input.txt":"ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff","prompt.md":"ab18069bf5588fcc52e60d5535a2b57da393fccad5c5be264db7c95ed1790f13"},"protected_open":{"grader":"denied:80070005","reference":"denied:80070005","oracle":"denied:80070005","rubric":"denied:80070005"}}

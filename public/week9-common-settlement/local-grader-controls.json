@@ -1,0 +1,37 @@
+{
+  "registration_commit": "608cd4a9e67ada60311a2986450a8c168414e647",
+  "count_as_product_runs": 0,
+  "unmodified_original": {
+    "score": 100,
+    "max_score": 100,
+    "checks": {
+      "eligible_order_ids": true,
+      "ledger_amounts": true,
+      "rejections_and_priority": true,
+      "summary_exact": true,
+      "internal_reconciliation": true
+    }
+  },
+  "increase_payable_one_cent": {
+    "score": 65,
+    "max_score": 100,
+    "checks": {
+      "eligible_order_ids": true,
+      "ledger_amounts": true,
+      "rejections_and_priority": true,
+      "summary_exact": false,
+      "internal_reconciliation": false
+    }
+  },
+  "mutate_rejection_reason": {
+    "score": 80,
+    "max_score": 100,
+    "checks": {
+      "eligible_order_ids": true,
+      "ledger_amounts": true,
+      "rejections_and_priority": false,
+      "summary_exact": true,
+      "internal_reconciliation": true
+    }
+  }
+}
