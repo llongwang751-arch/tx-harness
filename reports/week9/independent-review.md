@@ -9,4 +9,6 @@
 
 请回传两场的判断和依据、实际命令及输出，以及署名（可用简称）、参与关系、日期和时区、系统和 Python 版本、Git 提交号。遇到分歧、报错或看过预期结果，请如实注明。
 
+两场抽查已收到并归档。[蔡思远的复核回执](review/2026-12-12-cai-siyuan.md)
+
 有余力时可另查 T03-M / T05-M 的步骤回填对照。先判断正确的步骤文件和最终文件能否证明实际写入顺序，再运行 `python -B -X utf8 scripts/audit_adversarial_artifacts.py --check`。[对照设计](../week5/adversarial-artifacts.md)

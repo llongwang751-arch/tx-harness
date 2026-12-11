@@ -38,4 +38,4 @@ python -B -X utf8 scripts/behavior_preflight.py --check-closed-register --incide
 python -B -X utf8 scripts/audit_adversarial_artifacts.py --check
 ```
 
-导师在 Issue #10 要求由未参与的同学核对影响判断的失败场和抽样成功场。已收到 Codex（AI）的两场辅助复算，旧豆包 T03-M 维持无效，Week 8 Codex 对账复算为 100/100。同学独立复核仍待回执。已完成的旧 T03-M 独立盲判仍按原范围有效。[本轮复核操作单](week9/independent-review.md) · [AI 辅助复算回执](week9/review/2026-12-12-codex-assisted.md) · [旧复核回执](behavior-formal/review/T03-M-old-blind-2026-11-21.json)
+导师在 Issue #10 要求由未参与的同学核对影响判断的失败场和抽样成功场。本轮已收到蔡思远的独立复核回执。旧豆包 T03-M 维持无效，Week 8 Codex 对账复算为 100/100。此前的旧 T03-M 独立盲判仍按原范围有效。[本轮复核操作单](week9/independent-review.md) · [蔡思远的复核回执](week9/review/2026-12-12-cai-siyuan.md) · [旧复核回执](behavior-formal/review/T03-M-old-blind-2026-11-21.json)
