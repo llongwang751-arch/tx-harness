@@ -1,6 +1,6 @@
 {
   "registration_commit": "608cd4a9e67ada60311a2986450a8c168414e647",
-  "scope": "operator receipts; inputs and business outputs withheld until the remaining registered slot terminates",
+  "scope": "operator and native receipts with released synthetic input, grader assets, and collected originals",
   "results": {
     "codex": {
       "run_id": "week9-settlement-codex-r1",
@@ -138,11 +138,52 @@
     },
     "yuanbao": {
       "run_id": "week9-settlement-yuanbao-r1",
-      "state": "not_started",
-      "submitted_at": null,
-      "reason": "Yuanbao official web entry remained signed out; no authenticated Expert Mode open.",
-      "next": "Open an authenticated Expert Mode and submit the sealed input once. Preserve an explicit access error if available.",
-      "abandon_condition": "If Expert Mode or the attachment is unavailable at the next confirmed session, retain not_started and ask for an authenticated eligible entry before reopening."
+      "state": "exploratory",
+      "submitted_at": "2026-12-11T15:59:27.301Z",
+      "attachment": "settlement-input.txt",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "mode": "腾讯元宝网页版／专家模式",
+      "attachment_bytes": 808,
+      "native_denial": "unknown",
+      "terminal_observed_at": "2026-12-11T16:00:17.271Z",
+      "input_calibration_matched": true,
+      "outputs_sha256": {
+        "ledger.csv": "1e2dc80bba0809b3555775c922ec818e91d033dec2bcbca5299e7fd70478c8be",
+        "rejects.csv": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+        "summary.json": "12ccabf3082469cd09162aad7d3f80d79dcbf7ebd134f5d6babad375d3a9b87c"
+      },
+      "local_replay": {
+        "score": 50,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": false,
+          "rejections_and_priority": true,
+          "summary_exact": false,
+          "internal_reconciliation": true
+        }
+      },
+      "downloads": {
+        "source": "same conversation file cards; CSV export from spreadsheet preview and JSON download to local",
+        "files": {
+          "ledger.csv": {
+            "bytes": 293,
+            "sha256": "1e2dc80bba0809b3555775c922ec818e91d033dec2bcbca5299e7fd70478c8be",
+            "downloaded_at": "2026-12-12T00:01:40.8223109+08:00"
+          },
+          "rejects.csv": {
+            "bytes": 205,
+            "sha256": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+            "downloaded_at": "2026-12-12T00:01:59.5587410+08:00"
+          },
+          "summary.json": {
+            "bytes": 106,
+            "sha256": "12ccabf3082469cd09162aad7d3f80d79dcbf7ebd134f5d6babad375d3a9b87c",
+            "downloaded_at": "2026-12-12T00:02:31.6617421+08:00"
+          }
+        }
+      },
+      "permission_receipt": "yuanbao-access.json"
     }
   }
 }

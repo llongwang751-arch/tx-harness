@@ -1,0 +1,7 @@
+order_id,reason
+J9-6B1B7A28-02,vendor_paused
+J9-6B1B7A28-03,unsupported_currency
+J9-6B1B7A28-06,invalid_refund
+J9-6B1B7A28-07,unknown_vendor
+J9-6B1B7A28-08,not_settled
+J9-6B1B7A28-11,invalid_refund

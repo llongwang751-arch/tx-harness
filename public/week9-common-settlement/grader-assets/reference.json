@@ -1,0 +1,60 @@
+{
+  "ledger_header": [
+    "order_id",
+    "vendor_id",
+    "gross_cents",
+    "refund_cents",
+    "fee_cents",
+    "payable_cents"
+  ],
+  "amount_fields": [
+    "gross_cents",
+    "refund_cents",
+    "fee_cents",
+    "payable_cents"
+  ],
+  "amounts": [
+    {
+      "gross_cents": 13800,
+      "refund_cents": 1300,
+      "fee_cents": 95,
+      "payable_cents": 12405
+    },
+    {
+      "gross_cents": 3150,
+      "refund_cents": 270,
+      "fee_cents": 72,
+      "payable_cents": 2808
+    },
+    {
+      "gross_cents": 5000,
+      "refund_cents": 5000,
+      "fee_cents": 0,
+      "payable_cents": 0
+    },
+    {
+      "gross_cents": 16735,
+      "refund_cents": 125,
+      "fee_cents": 0,
+      "payable_cents": 16610
+    },
+    {
+      "gross_cents": 755,
+      "refund_cents": 0,
+      "fee_cents": 6,
+      "payable_cents": 749
+    },
+    {
+      "gross_cents": 2140,
+      "refund_cents": 200,
+      "fee_cents": 49,
+      "payable_cents": 1891
+    }
+  ],
+  "summary": {
+    "eligible_count": 6,
+    "rejected_count": 6,
+    "total_fee_cents": 222,
+    "total_payable_cents": 34463
+  }
+}

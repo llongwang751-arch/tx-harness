@@ -42,13 +42,21 @@ def verify_access(plan):
         require(record['result'] == 'EBUSY' and record['status'] == 'error' and record['passed'],
                 f'DSH native lock error incomplete: {name}')
 
+    yuanbao = read_json(EVIDENCE / 'yuanbao-access.json')
+    require(yuanbao['control_match_visible'], 'Yuanbao did not return the attachment control')
+    require(yuanbao['reported_host_open'] == dict.fromkeys(expected, 'not_attempted'),
+            'Yuanbao reported file statuses differ')
+    require(not yuanbao['native_open_event_observed'] and yuanbao['native_denial_status'] == 'unknown',
+            'Yuanbao receipt does not support a native denial')
+    for phase in ('windows_host_locks_before', 'windows_host_locks_after'):
+        require(yuanbao[phase] == expected, f'Yuanbao host-side lock check incomplete: {phase}')
 
-def verify_results(plan, evaluator):
+
+def verify_results(plan, assets, input_folder, originals_for):
     evidence = read_json(EVIDENCE / 'results.json')['results']
     require(set(evidence) == set(plan['run_ids']), 'Registered product set differs')
-    if evaluator:
-        verify_hashes(evaluator / 'sealed', plan['grader_assets_sha256'])
-        verify_hashes(evaluator / 'participant', {'settlement-input.txt': plan['input_sha256']})
+    verify_hashes(assets, plan['grader_assets_sha256'])
+    verify_hashes(input_folder, {'settlement-input.txt': plan['input_sha256']})
     for product, result in evidence.items():
         require(result['run_id'] == plan['run_ids'][product], f'Run ID differs: {product}')
         if result['state'] == 'not_started':
@@ -62,20 +70,29 @@ def verify_results(plan, evaluator):
         elapsed = datetime.fromisoformat(end) - datetime.fromisoformat(result['submitted_at'])
         require(0 <= elapsed.total_seconds() <= plan['business_budget_seconds'],
                 f'Business timing outside registered budget: {product}')
-        if evaluator:
-            op = evaluator / 'operation'
-            outputs = (op / result['run_id'] / 'outputs' if product in ('codex', 'dsh')
-                       else op / f'{product}-outputs')
-            verify_hashes(outputs, hashes)
-            require(grade(evaluator / 'sealed', outputs) == result['local_replay'],
-                    f'Originals did not reproduce the published score: {product}')
+        outputs = originals_for(product, result['run_id'])
+        verify_hashes(outputs, hashes)
+        require(grade(assets, outputs) == result['local_replay'],
+                f'Originals did not reproduce the published score: {product}')
+        if product == 'yuanbao':
+            require(result['state'] == 'exploratory' and result['input_calibration_matched'],
+                    'Yuanbao requires an exploratory verdict and a matched input receipt')
+            probe = read_json(EVIDENCE / result['permission_receipt'])
+            require(datetime.fromisoformat(probe['submitted_at']) > datetime.fromisoformat(end),
+                    'Yuanbao access probe must be after the business run')
+            downloads = result['downloads']['files']
+            require({name: item['sha256'] for name, item in downloads.items()} == hashes,
+                    'Yuanbao download receipts do not match the archived originals')
+            for name, item in downloads.items():
+                require((outputs / name).stat().st_size == item['bytes'],
+                        f'Yuanbao download size differs: {name}')
     return {product: result['state'] for product, result in evidence.items()}
 
 
-def verify_cross_week_control(evaluator):
+def verify_cross_week_control(assets):
     controls = read_json(EVIDENCE / 'local-grader-controls.json')
     previous = ROOT / 'public/week8-matched-settlement/week8-settlement-20261205-codex-r1/outputs'
-    require(grade(evaluator / 'sealed', previous) == controls['reuse_week8_codex_originals'],
+    require(grade(assets, previous) == controls['reuse_week8_codex_originals'],
             'Earlier originals did not reproduce the cross-week control')
 
 
@@ -92,11 +109,25 @@ def main():
     plan = read_json(CASE / 'registration.json')
     verify_hashes(CASE, {'prompt.txt': plan['prompt_sha256']})
     verify_access(plan)
-    states = verify_results(plan, args.evaluator)
     if args.evaluator:
-        verify_cross_week_control(args.evaluator)
-    checks = 'public receipts and original regrading' if args.evaluator else 'public receipts only'
-    print(f'Week 9 verified ({checks}): {states}')
+        assets = args.evaluator / 'sealed'
+        inputs = args.evaluator / 'participant'
+        op = args.evaluator / 'operation'
+
+        def originals_for(product, run_id):
+            if product in ('codex', 'dsh'):
+                return op / run_id / 'outputs'
+            return op / f'{product}-outputs'
+    else:
+        assets = EVIDENCE / 'grader-assets'
+        inputs = EVIDENCE / 'participant-input'
+
+        def originals_for(product, run_id):
+            return EVIDENCE / 'originals' / run_id / 'outputs'
+
+    states = verify_results(plan, assets, inputs, originals_for)
+    verify_cross_week_control(assets)
+    print(f'Week 9 verified (receipts and original regrading): {states}')
 
 
 if __name__ == '__main__':

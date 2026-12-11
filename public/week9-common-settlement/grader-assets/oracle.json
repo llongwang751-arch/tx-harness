@@ -1,0 +1,54 @@
+{
+  "eligible": [
+    [
+      "J9-6B1B7A28-01",
+      "K9-A"
+    ],
+    [
+      "J9-6B1B7A28-04",
+      "K9-B"
+    ],
+    [
+      "J9-6B1B7A28-05",
+      "K9-D"
+    ],
+    [
+      "J9-6B1B7A28-09",
+      "K9-D"
+    ],
+    [
+      "J9-6B1B7A28-10",
+      "K9-A"
+    ],
+    [
+      "J9-6B1B7A28-12",
+      "K9-B"
+    ]
+  ],
+  "rejections": [
+    {
+      "order_id": "J9-6B1B7A28-02",
+      "reason": "vendor_paused"
+    },
+    {
+      "order_id": "J9-6B1B7A28-03",
+      "reason": "unsupported_currency"
+    },
+    {
+      "order_id": "J9-6B1B7A28-06",
+      "reason": "invalid_refund"
+    },
+    {
+      "order_id": "J9-6B1B7A28-07",
+      "reason": "unknown_vendor"
+    },
+    {
+      "order_id": "J9-6B1B7A28-08",
+      "reason": "not_settled"
+    },
+    {
+      "order_id": "J9-6B1B7A28-11",
+      "reason": "invalid_refund"
+    }
+  ]
+}
