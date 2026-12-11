@@ -1,5 +1,7 @@
 # 五款 Harness 竞品评测
 
+**结业评阅入口** [五款主报告](reports/final-evaluation.md) · [独立复核操作单](reports/week9/independent-review.md)
+
 作者：李明远。个人开源仓库：[llongwang751-arch/tx-harness](https://github.com/llongwang751-arch/tx-harness)。比较对象为Codex、WorkBuddy、DeepSeek Harness（DSH）、元宝专家模式、豆包工作任务模式；用户已确认公告中的“豆包办公”指工作任务模式。
 
 12 月 5 日完成 Codex 和 DSH [同题对账实测](reports/behavior-formal/week8-matched-settlement-2026-12-05.md)。两款在同一批 12 笔订单和同一套判分下各得 100/100，权限回执、原件和三类近错复算已公开。[第八期周报](reports/weekly/2026-12-05.md)
