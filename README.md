@@ -1,6 +1,6 @@
 # 五款 Harness 竞品评测
 
-**结业评阅入口** [五款主报告](reports/final-evaluation.md) · [独立复核操作单](reports/week9/independent-review.md)
+**结业评阅入口** Week 9 评阅以 `codex/week-9-evaluation` 分支的提交为准。[Week 9 PR #11](https://github.com/llongwang751-arch/tx-harness/pull/11) · [五款主报告](reports/final-evaluation.md) · [公开复算材料](public/week9-common-settlement) · [独立复核回执](reports/week9/review/2026-12-12-cai-siyuan.md)
 
 作者：李明远。个人开源仓库：[llongwang751-arch/tx-harness](https://github.com/llongwang751-arch/tx-harness)。比较对象为Codex、WorkBuddy、DeepSeek Harness（DSH）、元宝专家模式、豆包工作任务模式；用户已确认公告中的“豆包办公”指工作任务模式。
 
