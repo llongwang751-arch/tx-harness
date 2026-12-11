@@ -33,5 +33,16 @@
       "summary_exact": true,
       "internal_reconciliation": true
     }
+  },
+  "reuse_week8_codex_originals": {
+    "score": 10,
+    "max_score": 100,
+    "checks": {
+      "eligible_order_ids": false,
+      "ledger_amounts": false,
+      "rejections_and_priority": false,
+      "summary_exact": false,
+      "internal_reconciliation": true
+    }
   }
 }

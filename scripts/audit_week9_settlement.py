@@ -72,6 +72,13 @@ def verify_results(plan, evaluator):
     return {product: result['state'] for product, result in evidence.items()}
 
 
+def verify_cross_week_control(evaluator):
+    controls = read_json(EVIDENCE / 'local-grader-controls.json')
+    previous = ROOT / 'public/week8-matched-settlement/week8-settlement-20261205-codex-r1/outputs'
+    require(grade(evaluator / 'sealed', previous) == controls['reuse_week8_codex_originals'],
+            'Earlier originals did not reproduce the cross-week control')
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--evaluator', type=Path, help='Directory holding the sealed input and originals')
@@ -86,6 +93,8 @@ def main():
     verify_hashes(CASE, {'prompt.txt': plan['prompt_sha256']})
     verify_access(plan)
     states = verify_results(plan, args.evaluator)
+    if args.evaluator:
+        verify_cross_week_control(args.evaluator)
     checks = 'public receipts and original regrading' if args.evaluator else 'public receipts only'
     print(f'Week 9 verified ({checks}): {states}')
 

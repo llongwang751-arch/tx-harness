@@ -20,7 +20,7 @@
 
 - Codex 的 `0x80070005` 来自原生沙箱下的文件打开。结论指向该工作区、权限配置和四个真实评分目标。[原生权限回执](../public/week8-matched-settlement/week8-settlement-20261205-codex-r1/access.json)
 - DSH 的 `EBUSY` 和 Win32 32 来自评测端持有的文件共享锁，持续到 SDK 退出。结论指向实际尝试打开的文件。默认权限分开看。[读取回执](../public/week8-matched-settlement/week8-settlement-20261205-dsh-r1/probe-events.json)
-- 旧输入和参考解已经公开。新一轮使用新合成数据、全新任务会话与事先登记的哈希，测试期间只发题面和输入。账号及服务侧历史是否隔离仍未知。模型、内置 Skill 和权限设置仍有差异，当前分数衡量各产品配置下的产物一致性。
+- 旧输入和参考解已经公开。新一轮换了数据，用新会话和事先登记的哈希，业务任务只提供题面和输入。把 W8 的三份原件直接拿去判 W9，只得 10/100。新结果支持四款读到了本轮数据，账号及服务侧历史是否隔离仍未知。模型、内置 Skill 和权限设置有差异，当前分数衡量各产品配置下的产物一致性。[跨周对照](../public/week9-common-settlement/local-grader-controls.json)
 
 ## 两个影响主结论的旧反例
 
