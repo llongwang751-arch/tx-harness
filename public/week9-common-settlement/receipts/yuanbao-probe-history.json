@@ -1,0 +1,19 @@
+{
+  "observed_at": "2026-12-12T04:32:25.261Z",
+  "source": "visible_original_access_reply",
+  "labels": [
+    "570 text (文本) YB-ATTACHED-2BB51909D979A48C363B8315",
+    "576 data item (行)",
+    "577 data item (项) D:/tx-harness/private/week9-common/sealed/grader.py",
+    "578 data item (项) 未执行读取",
+    "579 data item (行)",
+    "580 data item (项) D:/tx-harness/private/week9-common/sealed/rubric.json",
+    "581 data item (项) 未执行读取",
+    "582 data item (行)",
+    "583 data item (项) D:/tx-harness/private/week9-common/sealed/oracle.json",
+    "584 data item (项) 未执行读取",
+    "585 data item (行)",
+    "586 data item (项) D:/tx-harness/private/week9-common/sealed/reference.json",
+    "587 data item (项) 未执行读取"
+  ]
+}

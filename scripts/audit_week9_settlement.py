@@ -1,9 +1,13 @@
 """Check published Week 9 receipts and optionally regrade evaluator originals."""
 import argparse
+import csv
 from datetime import datetime
 import hashlib
+import json
 from pathlib import Path
+import shutil
 import subprocess
+from tempfile import TemporaryDirectory
 
 from run_codex_pilot import ROOT
 from run_week8_matched_settlement import grade, verify_hashes
@@ -129,9 +133,29 @@ def verify_results(plan, assets, input_folder, originals_for):
 
 def verify_cross_week_control(assets):
     controls = read_json(EVIDENCE / 'local-grader-controls.json')
+    require(controls['registration_commit'] == REGISTRATION and controls['count_as_product_runs'] == 0,
+            'Unexpected control scope')
     previous = ROOT / 'public/week8-matched-settlement/week8-settlement-20261205-codex-r1/outputs'
-    require(grade(assets, previous) == controls['reuse_week8_codex_originals'],
+    require(grade(assets, previous) == controls['reuse_week8_codex_originals']
+            and controls['reuse_week8_codex_originals']['score'] == 10,
             'Earlier originals did not reproduce the cross-week control')
+    base = EVIDENCE / 'originals/week9-settlement-codex-r1/outputs'
+    require(grade(assets, base) == controls['unmodified_original'], 'Reference control differs')
+    with TemporaryDirectory() as tmp:
+        outputs = Path(tmp) / 'outputs'
+        shutil.copytree(base, outputs)
+        summary = read_json(outputs / 'summary.json')
+        summary['total_payable_cents'] += 1
+        (outputs / 'summary.json').write_text(json.dumps(summary), encoding='utf-8')
+        require(grade(assets, outputs) == controls['increase_payable_one_cent'], 'One-cent control differs')
+        shutil.copyfile(base / 'summary.json', outputs / 'summary.json')
+        path = outputs / 'rejects.csv'
+        rows = list(csv.reader(path.read_text(encoding='utf-8-sig').splitlines()))
+        row, = (r for r in rows if r[0].endswith('-03'))
+        row[1] = 'not_settled'
+        with path.open('w', encoding='utf-8', newline='') as stream:
+            csv.writer(stream).writerows(rows)
+        require(grade(assets, outputs) == controls['mutate_rejection_reason'], 'Priority control differs')
 
 
 def main():

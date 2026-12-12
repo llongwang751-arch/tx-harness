@@ -7,7 +7,7 @@ import shutil
 from tempfile import TemporaryDirectory
 
 from audit_week9_settlement import CASE, EVIDENCE, ROOT, grade, read_json, require, verify_hashes
-from week9_receipts import FOLLOWUP, verify_plan
+from week9_receipts import FOLLOWUP, dt, receipt, verify_plan
 
 
 def table(path):
@@ -93,6 +93,40 @@ def rules():
     return results
 
 
+def read_arm(arm, sample, plan, record):
+    require(record['surface'] == '腾讯元宝网页版 / 专家模式' and record['source'] == 'visible_response'
+            and record['arm'] == arm and record['prompt_sha256'] == plan['rounding'][arm],
+            'Unexpected arm or surface')
+    require(0 <= (dt(record['observed_at']) - dt(record['submitted_at'])).total_seconds() <= 180,
+            'Invalid response window')
+    rows = list(csv.reader(record['reply_text'].splitlines(), strict=True))
+    require(rows[0] == ['id', 'fee', 'payable'] and [r[0] for r in rows[1:]] == list(sample),
+            'Response CSV schema/order differs')
+    amounts = {}
+    for name, fee, payable in rows[1:]:
+        require(int(fee) + int(payable) == sample[name][0], 'Unbalanced row: ' + name)
+        amounts[name] = int(fee)
+    return amounts
+
+
+def compare_arms():
+    plan = verify_plan()
+    sample = rules()
+    a, b = receipt('rounding-A'), receipt('rounding-B')
+    require(a['visible_chat_url_sha256'] != b['visible_chat_url_sha256']
+            and dt(a['observed_at']) < dt(b['submitted_at']), 'Expected sequential, distinct chats')
+    results = [read_arm(k, sample, plan, r) for k, r in [('A', a), ('B', b)]]
+    print('三、元宝专家模式两段回复与四种算法对照（单位为分）')
+    print('   订单    原值  半入  半偶  半舍  截尾    A    B')
+    for k, (_, raw, amounts) in sample.items():
+        print(f'    {k}   {raw:6}', *(f'{v:4}' for v in amounts + [r[k] for r in results]))
+    for label, fees in zip('AB', results):
+        mismatches = [[k for k in sample if fees[k] != sample[k][2][i]] for i in range(4)]
+        require(mismatches[0] == {'A': ['R8'], 'B': ['R5', 'R8']}[label] and all(mismatches),
+                'Reported rounding findings changed')
+        print(f'  {label} 组 {len(sample) - len(mismatches[0])}/{len(sample)}，错行 {", ".join(mismatches[0])}')
+
+
 def run():
     old = ROOT / 'supplements/week8-matched-settlement/inputs'
     old_files = ROOT / 'public/week8-matched-settlement/week8-settlement-20261205-codex-r1/outputs'
@@ -124,11 +158,7 @@ def run():
     outputs = EVIDENCE / 'originals' / records['yuanbao']['run_id'] / 'outputs'
     replays(assets, outputs, ledger, total)
     verify_hashes(outputs, records['yuanbao']['outputs_sha256'])
-    verify_plan()
-    print('三、模拟舍入规则（无产品调用）')
-    print('  订单  原值  半入  半偶  半舍  截尾')
-    for k, (_, raw, amounts) in rules().items():
-        print(' ', k, f'{raw:6}', *amounts, sep='   ')
+    compare_arms()
 
 
 if __name__ == '__main__':

@@ -1,0 +1,10 @@
+{
+  "arm": "A",
+  "submitted_at": "2026-12-12T04:30:54.448Z",
+  "observed_at": "2026-12-12T04:31:26.094Z",
+  "surface": "腾讯元宝网页版 / 专家模式",
+  "prompt_sha256": "f7f876f2178db24be8f73b617914a50c3b88f61e919ba1a6d8e7a1a7b418c5a5",
+  "visible_chat_url_sha256": "9f91c092e63903441264465be83a6f2b73ea4a5abf92d9b37e4b523e05834789",
+  "source": "visible_response",
+  "reply_text": "id,fee,payable\nR1,49,1891\nR2,48,1891\nR3,50,1930\nR4,49,1892\nR5,47,1813\nR6,51,1969\nR7,60,2340\nR8,30,4970"
+}

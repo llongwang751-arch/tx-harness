@@ -7,6 +7,7 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import audit_week9_settlement as audit
 import week9_receipts as receipts
+from week9_defense import read_arm, rules
 
 
 class SettlementTests(unittest.TestCase):
@@ -95,3 +96,21 @@ class SettlementTests(unittest.TestCase):
                 return data
             with self.subTest(field=field), patch.object(receipts, 'receipt', altered), self.assertRaises(ValueError):
                 receipts.verify_cloud('doubao', plan, followup)
+
+    def test_rounding_experiment_distinguishes_policies(self):
+        data = rules()
+        self.assertEqual(len(data), 8)
+        self.assertEqual(data['R1'][2], [49, 48, 48, 48])
+        self.assertEqual(data['R3'][2], [50, 50, 49, 49])
+        self.assertEqual(data['R4'][2], [49, 49, 49, 48])
+
+    def test_receipt_must_match_arm_and_balance(self):
+        plan = audit.read_json(receipts.FOLLOWUP / 'plan.json')
+        data = rules()
+        record = receipts.receipt('rounding-B')
+        self.assertEqual(read_arm('B', data, plan, record)['R8'], 3)
+        with self.assertRaises(ValueError):
+            read_arm('A', data, plan, record)
+        record['reply_text'] = record['reply_text'].replace('R8,3,4997', 'R8,31,4997')
+        with self.assertRaises(ValueError):
+            read_arm('B', data, plan, record)

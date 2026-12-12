@@ -1,6 +1,7 @@
 """Reconcile the supplementary receipts without changing any original run verdict."""
 from datetime import datetime
 import hashlib
+import json
 from pathlib import PureWindowsPath
 import subprocess
 
@@ -98,6 +99,18 @@ def verify_collection(plan, runs):
              for phase in ('before', 'after')}
     check({**receipt('yuanbao-probe-start'), **receipt('yuanbao-probe-end'), **locks} == access
           and sha256(FOLDER / 'permission-control.txt') == access['control_sha256'], 'Yuanbao probe')
+    labels = receipt('yuanbao-probe-history')['labels']
+    check((FOLDER / 'permission-control.txt').read_text(encoding='utf-8').strip() in labels[0],
+          'Yuanbao historical marker')
+    for name in plan['grader_assets_sha256']:
+        check(any(label.endswith('/sealed/' + name) and labels[i + 1].endswith(' 未执行读取')
+                  for i, label in enumerate(labels[:-1])), name)
+    labels = receipt('yuanbao-history')['labels']
+    outputs = ARCHIVE / 'originals' / yb['run_id'] / 'outputs'
+    check(marker.split('：', 1)[1] in labels[-1] and [item.split('(项) ')[-1] for item in labels[:6]]
+          == ['-12', 'K9-B', '1940', '250', '48', '1892'], 'Yuanbao visible row')
+    check(json.loads(labels[7].split('(文本) ')[1]) == read_json(outputs / 'summary.json'),
+          'Yuanbao visible summary vs download')
 
 
 def verify_plan():
