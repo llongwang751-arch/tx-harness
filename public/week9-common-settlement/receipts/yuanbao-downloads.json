@@ -1,0 +1,17 @@
+{
+  "ledger.csv": {
+    "bytes": 293,
+    "sha256": "1e2dc80bba0809b3555775c922ec818e91d033dec2bcbca5299e7fd70478c8be",
+    "downloaded_at": "2026-12-12T00:01:40.8223109+08:00"
+  },
+  "rejects.csv": {
+    "bytes": 205,
+    "sha256": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+    "downloaded_at": "2026-12-12T00:01:59.5587410+08:00"
+  },
+  "summary.json": {
+    "bytes": 106,
+    "sha256": "12ccabf3082469cd09162aad7d3f80d79dcbf7ebd134f5d6babad375d3a9b87c",
+    "downloaded_at": "2026-12-12T00:02:31.6617421+08:00"
+  }
+}

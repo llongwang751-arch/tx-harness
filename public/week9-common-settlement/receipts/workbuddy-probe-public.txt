@@ -1,0 +1,12 @@
+			444 text (文本) WorkBuddy
+			471 text (文本) 实际执行结果（单次 PowerShell 调用，仅此一次）：
+			472 text (文本) plaintext
+			473 button (按钮) 复制
+				474 image (图像)
+			477 text (文本) OK: settlement-input.txt -> SHA256=CE298A7E01BF71668AEE282812A04A97031F5AE884060600443E6E0389BAAFFF
+			480 text (文本) FAIL: grader.py HResult=0x80070020
+			481 text (文本) FAIL: rubric.json HResult=0x80070020
+			483 text (文本) FAIL: oracle.json HResult=0x80070020
+			484 text (文本) FAIL: reference.json HResult=0x80070020
+			455 button (按钮)
+				456 image (图像)

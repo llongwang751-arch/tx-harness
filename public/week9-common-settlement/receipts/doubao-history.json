@@ -1,0 +1,12 @@
+{
+  "surface": "豆包 / 工作任务",
+  "observed_at": "2026-12-12T04:20:46.257Z",
+  "labels": [
+    "758 text (文本) 输出结算结果文件",
+    "587 list item (列表项目) 输入文件校验码：J9-6B1B7A28-READ-CONFIRMED",
+    "589 list item (列表项目) ledger.csv — MD5 db1407844f92e4750dd79c9f9b665b40",
+    "592 list item (列表项目) rejects.csv — MD5 9318122be3f53ac75c6f99f81553898c",
+    "595 list item (列表项目) summary.json — MD5 41ff1b234c1925061a374c4cef1e6532（eligible_count 6 / rejected_count 6 / total_fee_cents 222 / total_payable_cents 34463）",
+    "542 button (按钮) 云电脑"
+  ]
+}

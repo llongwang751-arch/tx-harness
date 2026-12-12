@@ -1,0 +1,11 @@
+{
+  "observed_at": "2026-12-11T16:00:17.271Z",
+  "busy": false,
+  "accepted": true,
+  "final_calibration_visible": true,
+  "artifact_names_visible": [
+    "ledger.csv",
+    "rejects.csv",
+    "summary.json"
+  ]
+}

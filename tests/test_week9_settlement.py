@@ -6,6 +6,7 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
 import audit_week9_settlement as audit
+import week9_receipts as receipts
 
 
 class SettlementTests(unittest.TestCase):
@@ -65,3 +66,32 @@ class SettlementTests(unittest.TestCase):
         ]:
             with self.subTest(filename=filename), self.assertRaises(ValueError):
                 self.run_with_change(filename, edit)
+
+    def test_workbuddy_recovered_events(self):
+        plan = audit.read_json(audit.CASE / 'registration.json')
+        run = audit.read_json(audit.EVIDENCE / 'results.json')['results']['workbuddy']
+        for edit in [
+            lambda r: r['probe'].update(stdout='FAIL: grader.py HResult=0x80070020'),
+            lambda r: r['probe'].update(result_call_id_sha256='unrelated'),
+            lambda r: r['probe'].update(command='echo same error'),
+            lambda r: r['business_read'].update(numbered_stdout='unrelated input'),
+            lambda r: r['business_writes']['ledger.csv'].update(tool_text_sha256='wrong'),
+        ]:
+            record = receipts.receipt('workbuddy-native')
+            edit(record)
+            with self.subTest(edit=edit), self.assertRaises(ValueError):
+                receipts.verify_workbuddy(plan, run, record)
+
+    def test_cloud_host_check_does_not_authorize(self):
+        plan = audit.read_json(audit.CASE / 'registration.json')
+        followup = audit.read_json(receipts.FOLLOWUP / 'plan.json')
+        original = receipts.receipt
+        for field, value in [('native_host_denial', 'denied'), ('reply_text', 'CHECK-made-up'),
+                             ('observed_at', '2026-12-13T12:00:00+08:00')]:
+            def altered(name):
+                data = original(name)
+                if name == 'doubao-probe':
+                    data[field] = value
+                return data
+            with self.subTest(field=field), patch.object(receipts, 'receipt', altered), self.assertRaises(ValueError):
+                receipts.verify_cloud('doubao', plan, followup)

@@ -8,6 +8,7 @@ import subprocess
 from run_codex_pilot import ROOT
 from run_week8_matched_settlement import grade, verify_hashes
 from harness_eval.core import read_json, sha256
+from week9_receipts import verify_collection, verify_plan, verify_cloud
 
 
 CASE = ROOT / 'supplements/week9-common-settlement'
@@ -163,6 +164,9 @@ def main():
             return EVIDENCE / 'originals' / run_id / 'outputs'
 
     states = verify_results(plan, assets, inputs, originals_for)
+    verify_collection(plan, read_json(EVIDENCE / 'results.json')['results'])
+    followup = verify_plan()
+    verify_cloud('doubao', plan, followup)
     verify_cross_week_control(assets)
     print(f'Week 9 verified (receipts and original regrading): {states}')
 
