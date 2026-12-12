@@ -12,6 +12,7 @@ ARCHIVE = ROOT / 'public/week9-common-settlement'
 FOLDER = ARCHIVE / 'receipts'
 FOLLOWUP = ROOT / 'supplements/week9-followup'
 PLAN_COMMIT = '3d73a3f3f2f242f12aa448ecf045375155a31950'
+RECEIPT_COMMIT = '069f089e63a1605268789d292f8f257dd522cca0'
 dt = datetime.fromisoformat
 
 
@@ -120,6 +121,17 @@ def verify_plan():
                                        cwd=ROOT)
         check(blob == path.read_bytes(), f'follow-up plan {name}')
     return read_json(FOLLOWUP / 'plan.json')
+
+
+def verify_published_bytes():
+    """Catch coordinated edits of an artifact *and* its recorded digest."""
+    names = subprocess.check_output(
+        ['git', 'ls-tree', '-r', '--name-only', '-z', RECEIPT_COMMIT, '--',
+         ARCHIVE.relative_to(ROOT).as_posix()], cwd=ROOT).decode().split('\0')
+    evidence = [name for name in names if name and not name.endswith('.md')]
+    check(any(name.endswith('/results.json') for name in evidence), 'empty receipt tree')
+    subprocess.run(['git', 'diff', '--quiet', '--no-ext-diff', RECEIPT_COMMIT, '--', *evidence],
+                   cwd=ROOT, check=True)
 
 
 def verify_cloud(product, plan, followup):

@@ -12,7 +12,7 @@ from tempfile import TemporaryDirectory
 from run_codex_pilot import ROOT
 from run_week8_matched_settlement import grade, verify_hashes
 from harness_eval.core import read_json, sha256
-from week9_receipts import verify_collection, verify_plan, verify_cloud
+from week9_receipts import verify_collection, verify_plan, verify_cloud, verify_published_bytes
 
 
 CASE = ROOT / 'supplements/week9-common-settlement'
@@ -193,6 +193,7 @@ def main():
     for product in ('doubao', 'yuanbao'):
         verify_cloud(product, plan, followup)
     verify_cross_week_control(assets)
+    verify_published_bytes()
     print(f'Week 9 verified (receipts and original regrading): {states}')
 
 

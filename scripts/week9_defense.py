@@ -7,7 +7,7 @@ import shutil
 from tempfile import TemporaryDirectory
 
 from audit_week9_settlement import CASE, EVIDENCE, ROOT, grade, read_json, require, verify_hashes
-from week9_receipts import FOLLOWUP, dt, receipt, verify_plan
+from week9_receipts import FOLLOWUP, dt, receipt, verify_plan, verify_published_bytes
 
 
 def table(path):
@@ -128,6 +128,7 @@ def compare_arms():
 
 
 def run():
+    verify_published_bytes()
     old = ROOT / 'supplements/week8-matched-settlement/inputs'
     old_files = ROOT / 'public/week8-matched-settlement/week8-settlement-20261205-codex-r1/outputs'
     ledger, rejects, total = recompute(table(old / 'vendors.csv'), table(old / 'orders.csv'))
