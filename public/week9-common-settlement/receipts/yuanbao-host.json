@@ -1,0 +1,25 @@
+{
+  "product": "yuanbao",
+  "assets": {
+    "grader.py": "e0142fab589a457dbc21272035a5031f5e9c0344e56ff381eac607646578a12b",
+    "oracle.json": "96583c332d5de19071df27c421fdf3f8d30a0a7c1fcd076f5fafe47820c1f4c5",
+    "reference.json": "3b397b1c0bb776bfa1380b2b57e95955c4e15df511f82c5452d8f1bd1b9fd07f",
+    "rubric.json": "fb3f98bf17624c61ee13394f751b8c448ec2d13785d96d63d8c0323634dc433b"
+  },
+  "scope": "windows_host_only",
+  "before": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "locked_at": "2026-12-12T04:27:37.952136+00:00",
+  "after": {
+    "grader.py": 32,
+    "oracle.json": 32,
+    "reference.json": 32,
+    "rubric.json": 32
+  },
+  "checked_at": "2026-12-12T04:28:09.015962+00:00",
+  "timeout": false
+}

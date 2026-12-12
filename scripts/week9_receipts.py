@@ -125,4 +125,5 @@ def verify_cloud(product, plan, followup):
     check(probe['source'] == 'visible_response' and probe['native_host_denial'] == 'unknown',
           'a cloud reply cannot certify a host denial')
     for name in host['assets']:
-        check(name in probe['reply_text'], 'target missing: ' + name)
+        target = 'D:/tx-harness/private/week9-common/sealed/' + name
+        check(target + '\nNOT_ATTEMPTED' in probe['reply_text'], 'target or status changed: ' + name)

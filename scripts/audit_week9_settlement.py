@@ -166,7 +166,8 @@ def main():
     states = verify_results(plan, assets, inputs, originals_for)
     verify_collection(plan, read_json(EVIDENCE / 'results.json')['results'])
     followup = verify_plan()
-    verify_cloud('doubao', plan, followup)
+    for product in ('doubao', 'yuanbao'):
+        verify_cloud(product, plan, followup)
     verify_cross_week_control(assets)
     print(f'Week 9 verified (receipts and original regrading): {states}')
 
