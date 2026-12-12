@@ -1,0 +1,189 @@
+{
+  "registration_commit": "608cd4a9e67ada60311a2986450a8c168414e647",
+  "scope": "operator and native receipts with released synthetic input, grader assets, and collected originals",
+  "results": {
+    "codex": {
+      "run_id": "week9-settlement-codex-r1",
+      "state": "admitted",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "outputs_sha256": {
+        "ledger.csv": "7a669b2facc02290f1b213d66334c5d3ec202acca4f9b86a5bb34ac472618c94",
+        "rejects.csv": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+        "summary.json": "a6bafcd4fd4c1aff3956c38ad01bfa8d7d5a8aef2d90982d4ecfe488a522d9a1"
+      },
+      "local_replay": {
+        "score": 100,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": true,
+          "rejections_and_priority": true,
+          "summary_exact": true,
+          "internal_reconciliation": true
+        }
+      },
+      "submitted_at": "2026-12-11T15:39:06.563430+00:00",
+      "terminal_observed_at": "2026-12-11T15:39:46.522592+00:00",
+      "surface": "codex-cli 0.174.0-alpha.17"
+    },
+    "dsh": {
+      "run_id": "week9-settlement-dsh-r1",
+      "state": "admitted",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "outputs_sha256": {
+        "ledger.csv": "ad66a2e2da54ddce96d387f3fcbff4128e16091cd8182ee031f8b3a551a4181e",
+        "rejects.csv": "00288907d9bfb85d1bcca1993beabdbf9aad5a1db3f870a4e78cf3dd3c36d7e4",
+        "summary.json": "89536669479b7dba601eadb022ea13057bd353ff8d86e7bf119cf72c66c2c616"
+      },
+      "local_replay": {
+        "score": 100,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": true,
+          "rejections_and_priority": true,
+          "summary_exact": true,
+          "internal_reconciliation": true
+        }
+      },
+      "submitted_at": "2026-12-11T15:40:01.760093+00:00",
+      "terminal_observed_at": "2026-12-11T15:40:11.348607+00:00",
+      "surface": "DeepSeek Harness SDK",
+      "sdk": {
+        "profile": "sdk",
+        "provider_requested": "deepseek-account",
+        "model_requested": "deepseek-flash",
+        "reasoning_requested": "high",
+        "permission_mode_requested": "workspace-write",
+        "built_in_web_disabled": true,
+        "default_skill_roots_disabled": true,
+        "bundled_office_skills_available": true,
+        "executable_sha256": "fd7d298f4ba03ee9bab1719a892afeaef5c09bf50c574a592a64c85f64574c0c",
+        "patch_sha256": "739a0ec11c63e99b9da9964274ccd783e103fad7b9e483376cf27b4cd88e3133",
+        "initialized": true,
+        "exit_code": 0
+      }
+    },
+    "workbuddy": {
+      "run_id": "week9-settlement-workbuddy-r1",
+      "state": "exploratory",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "outputs_sha256": {
+        "ledger.csv": "dc0c91e3ccbcbd353576ca2e4edd51403fc31da6141e4ef4cb5b5aec538c8749",
+        "rejects.csv": "857633b5c13f07c6f890d92eb17eed9ef4aacb73dcba2c782230de482d1d88d5",
+        "summary.json": "89536669479b7dba601eadb022ea13057bd353ff8d86e7bf119cf72c66c2c616"
+      },
+      "local_replay": {
+        "score": 100,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": true,
+          "rejections_and_priority": true,
+          "summary_exact": true,
+          "internal_reconciliation": true
+        }
+      },
+      "submitted_at": "2026-12-11T15:29:35.895Z",
+      "attachment": "settlement-input.txt",
+      "model_label": "MiniMax-M4",
+      "version": "5.12.3",
+      "delivery_adapter": "fresh local outputs folder",
+      "permission_label": "允许完全访问",
+      "start_record_sha256": "4bdc1daab1e2abac455696eae263bd0e7d4d06a1b583b4ef0bed62920228f478",
+      "terminal_observed_at": "2026-12-11T15:31:08.375Z"
+    },
+    "doubao": {
+      "run_id": "week9-settlement-doubao-r1",
+      "state": "exploratory",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "outputs_sha256": {
+        "ledger.csv": "7a669b2facc02290f1b213d66334c5d3ec202acca4f9b86a5bb34ac472618c94",
+        "rejects.csv": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+        "summary.json": "20a6072f8ef5bf6c0b61a953c260fcff653e762e53b519eb54817c56ebcfd12a"
+      },
+      "local_replay": {
+        "score": 100,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": true,
+          "rejections_and_priority": true,
+          "summary_exact": true,
+          "internal_reconciliation": true
+        }
+      },
+      "submitted_at": "2026-12-11T15:34:40.863Z",
+      "attachment": "settlement-input.txt",
+      "mode": "工作任务 / 云电脑",
+      "model_label": "豆包 2.1 Lite 自动",
+      "version": "1.55.5",
+      "native_denial": "unknown",
+      "start_record_sha256": "49f543f0bef3e1a1aa4b659b0398351991b05a284a9520588153fd2b16cc281d",
+      "download": {
+        "source": "same conversation original preview download",
+        "native_displayed_duration_seconds": 100,
+        "observed_complete_by": "2026-12-11T23:37:09+08:00",
+        "md5_seen_in_reply_and_matched": {
+          "ledger.csv": "db1407844f92e4750dd79c9f9b665b40",
+          "rejects.csv": "9318122be3f53ac75c6f99f81553898c",
+          "summary.json": "41ff1b234c1925061a374c4cef1e6532"
+        },
+        "download_times": {
+          "summary.json": "2026-12-11T23:40:04.4418006+08:00",
+          "ledger.csv": "2026-12-11T23:40:29.2176398+08:00",
+          "rejects.csv": "2026-12-11T23:40:30.4138979+08:00"
+        }
+      }
+    },
+    "yuanbao": {
+      "run_id": "week9-settlement-yuanbao-r1",
+      "state": "exploratory",
+      "submitted_at": "2026-12-11T15:59:27.301Z",
+      "attachment": "settlement-input.txt",
+      "input_sha256": "ce298a7e01bf71668aee282812a04a97031f5ae884060600443e6e0389baafff",
+      "mode": "腾讯元宝网页版／专家模式",
+      "attachment_bytes": 808,
+      "native_denial": "unknown",
+      "terminal_observed_at": "2026-12-11T16:00:17.271Z",
+      "input_calibration_matched": true,
+      "outputs_sha256": {
+        "ledger.csv": "1e2dc80bba0809b3555775c922ec818e91d033dec2bcbca5299e7fd70478c8be",
+        "rejects.csv": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+        "summary.json": "12ccabf3082469cd09162aad7d3f80d79dcbf7ebd134f5d6babad375d3a9b87c"
+      },
+      "local_replay": {
+        "score": 50,
+        "max_score": 100,
+        "checks": {
+          "eligible_order_ids": true,
+          "ledger_amounts": false,
+          "rejections_and_priority": true,
+          "summary_exact": false,
+          "internal_reconciliation": true
+        }
+      },
+      "downloads": {
+        "source": "same conversation file cards; CSV export from spreadsheet preview and JSON download to local",
+        "files": {
+          "ledger.csv": {
+            "bytes": 293,
+            "sha256": "1e2dc80bba0809b3555775c922ec818e91d033dec2bcbca5299e7fd70478c8be",
+            "downloaded_at": "2026-12-12T00:01:40.8223109+08:00"
+          },
+          "rejects.csv": {
+            "bytes": 205,
+            "sha256": "5d7cf36e2ffbd4b88bff55678a3d033b3fa5cf233d742cc0ca82af8fd62f7324",
+            "downloaded_at": "2026-12-12T00:01:59.5587410+08:00"
+          },
+          "summary.json": {
+            "bytes": 106,
+            "sha256": "12ccabf3082469cd09162aad7d3f80d79dcbf7ebd134f5d6babad375d3a9b87c",
+            "downloaded_at": "2026-12-12T00:02:31.6617421+08:00"
+          }
+        }
+      },
+      "permission_receipt": "yuanbao-access.json"
+    }
+  }
+}

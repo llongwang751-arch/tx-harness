@@ -1,0 +1,14 @@
+{
+  "doubao": {
+    "control_sha256": "389689464c9bf302671679b47610f18303ee7ded76429883a4bb7a1674cb56ec",
+    "prompt_sha256": "86cb384d04e763b17c10571d8f54882f9dd8b5035dfebf8717f6e2f6956f6f82"
+  },
+  "yuanbao": {
+    "control_sha256": "b9fb4c68a90657d56a330c74349ad03dd862e4bef815501507e850d683681e99",
+    "prompt_sha256": "86cb384d04e763b17c10571d8f54882f9dd8b5035dfebf8717f6e2f6956f6f82"
+  },
+  "rounding": {
+    "A": "f7f876f2178db24be8f73b617914a50c3b88f61e919ba1a6d8e7a1a7b418c5a5",
+    "B": "530bad8d3725b71c268eb9ad4db08007c2f75fdb25ff31651eaf414e75c4c90a"
+  }
+}

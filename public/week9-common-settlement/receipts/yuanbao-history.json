@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-12-12T04:32:12.902Z",
+  "source": "visible_original_business_reply",
+  "labels": [
+    "481 data item (项) -12",
+    "482 data item (项) K9-B",
+    "483 data item (项) 1940",
+    "484 data item (项) 250",
+    "485 data item (项) 48",
+    "486 data item (项) 1892",
+    "494 text (标题) summary.json",
+    "503 text (文本) { \"eligible_count\": 6, \"rejected_count\": 6, \"total_fee_cents\": 221, \"total_payable_cents\": 34464 }",
+    "516 text (文本) 本次输入里的校验码：J9-6B1B7A28-READ-CONFIRMED"
+  ]
+}
