@@ -1,6 +1,10 @@
 # 五款 Harness 竞品评测
 
-**结业评阅入口** Week 9 评阅以 `codex/week-9-evaluation` 分支的提交为准。[Week 9 PR #11](https://github.com/llongwang751-arch/tx-harness/pull/11) · [五款主报告](reports/final-evaluation.md) · [公开复算材料](public/week9-common-settlement) · [独立复核回执](reports/week9/review/2026-12-12-cai-siyuan.md)
+**第十周评阅入口** [PR #13](https://github.com/llongwang751-arch/tx-harness/pull/13) · [同会话实测](reports/week10/README.md) · [逐字段答辩演示](reports/week10/defense.md) · [周报草稿](reports/weekly/2026-12-19.md)
+
+本周 WorkBuddy 用新输入完成 1 场同会话核验，复算 100/100。原五款同题结论保持不变。五场盲核和本人现场答辩尚未完成。
+
+**第九周历史材料** [Week 9 PR #11](https://github.com/llongwang751-arch/tx-harness/pull/11) · [五款主报告](reports/final-evaluation.md) · [公开复算材料](public/week9-common-settlement) · [旧豆包和 W8 成功场回执](reports/week9/review/2026-12-12-cai-siyuan.md)
 
 12 月 12 日复查了三款产品的权限记录，修复复核程序会放过错误准入状态的问题。元宝两组八笔对照分别答对 7 笔和 6 笔。原业务五场中正式准入 2 场，探索 3 场，产物分保持不变。[复查和对照](reports/week9/followup.md) · [三分钟答辩演示](reports/week9/defense.md)
 

@@ -2,6 +2,8 @@
 
 李明远 · 2026-12-12 · [导师 Week 8 反馈](https://github.com/llongwang751-arch/tx-harness/issues/10)
 
+> 12 月 19 日更新。按[导师反馈 #12](https://github.com/llongwang751-arch/tx-harness/issues/12)新增一次 [WorkBuddy 同会话复测](week10/README.md)，12 笔新订单，四份评分文件均被外置锁拦截，三份产物复算 100 分。此场用新输入，不改变下表。W9 原五场独立盲核尚未收回，[字段重算](week10/defense.md)已离线核对，现场答辩待核验。
+
 第九周五款对同一批 12 笔新订单结算，共交付 15 份文件。四款金额和排除原因全部正确。元宝有一笔手续费少算 1 分，汇总随之出错，但三份文件相互能对上。只看对账结果会漏掉这笔错单。
 
 正式准入的 Codex 和 DSH 各得 100/100。这道题没有区分出两者的业务高下，区别在于阻止访问的机制。Codex 记录了沙箱拒绝，DSH 遇到评测端的共享锁。另三场保留为探索，均可复算产物。[现场与原件](week9/common-settlement.md) · [权限补证和舍入对照](week9/followup.md) · [三分钟答辩](week9/defense.md)
