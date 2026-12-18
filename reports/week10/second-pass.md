@@ -24,7 +24,7 @@
 
 首轮报告将计算记录为 AI 复算。第二轮原件也写明，在该会话内，规则解释、取整判断、扣分和权限核对由 Codex 完成，无法核实会话外的人工判断。原件还记载第二轮开始前已获知五份总分一致。两份原件及转述分别留存，未改署名。**数值和权限分类核对完成，首轮真人独立性尚未核实。** 如有揭盲前单独留存的手算、程序输出或初评表，可据原始记录继续核对。
 
-另准备一份重新随机编号的[备用包摘要](reserve-commitment.json)，保留原始文件字节，仅供未接触过结果的复核人使用。尚未用于评分。提交人可在本机用 `python -B -X utf8 scripts/week10_blind.py private/w10-fresh-review --verify --reserve` 验证，不影响原包。
+另准备一份重新随机编号的[备用包摘要](reserve-commitment.json)，保留原始文件字节，仅供未接触过结果的复核人使用。其后 R01 已交回[两套编号的首轮判断](README.md)，按同一轮五场统计。提交人可在本机用 `python -B -X utf8 scripts/week10_blind.py private/w10-fresh-review --verify --reserve` 验证，不影响原包。
 
 ## 复现
 

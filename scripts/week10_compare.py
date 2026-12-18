@@ -10,6 +10,47 @@ import sys
 from week10_blind import BASE, REVIEW, ROOT, check, digest
 
 
+def compare_r01(machine, original):
+    """A single review returned two permutations of the same five deliverables."""
+    report = json.loads((REVIEW / 'r01.json').read_bytes())
+    check((report['review_count'], report['unique_runs']) == (1, 5), 'duplicate review count')
+    if original:
+        check(original.resolve() == (ROOT / 'private/w10-review').resolve(), 'expected original packet')
+        sealed = ROOT / 'private/w10-fresh-review/sealed-R01'
+        for name, checksum in report['files'].items():
+            path = (sealed / name).resolve()
+            check(path.is_relative_to(sealed.resolve()) and digest(path.read_bytes()) == checksum,
+                  'R01 file mismatch')
+    for name, commitment in [('w10-review', 'commitment.json'),
+                             ('w10-fresh-review', 'reserve-commitment.json')]:
+        packet = report['packets'][name]
+        hashes = json.loads((REVIEW / commitment).read_bytes())
+        check(packet['zip_sha256'] == hashes['packet_sha256'], 'R01 wrong packet')
+        rows = packet['rows']
+        check([r[0] for r in rows] == list('ABCDE'), 'R01 labels')
+        check(all(type(v) is int for r in rows for v in r[1:]), 'R01 values')
+        check(Counter(tuple(r[1:]) for r in rows) == Counter(map(tuple, machine.values())), 'R01 scores')
+        if original:
+            folder = ROOT / 'private' / name
+            key = (folder / 'mapping.json').read_bytes()
+            check(digest(key) == hashes['key_sha256'] and
+                  digest((folder / 'W9-blind.zip').read_bytes()) == packet['zip_sha256'], 'R01 commitments')
+            mapping = json.loads(key)['mapping']
+            with (sealed / name / 'return.csv').open(encoding='utf-8-sig', newline='') as f:
+                returned = list(csv.reader(f))[1:]
+            text = (sealed / name / 'report.md').read_text(encoding='utf-8')
+            check(packet['zip_sha256'] in text, 'R01 original package reference')
+            for csv_row, row in zip(returned, rows, strict=True):
+                label = row[0]
+                check(csv_row[0] == label and list(map(int, csv_row[1:7])) == row[1:7], 'R01 CSV')
+                line, = [s for s in text.splitlines() if s.startswith(f'| {label} | ') and s.count('|') == 8]
+                fields = [s.strip(' *') for s in line.strip('|').split('|')]
+                check(list(map(int, fields[1:5])) == row[7:] and int(fields[6]) == row[6]
+                      and list(map(int, fields[5].split('/'))) == row[1:6], 'R01 report')
+                check(row[1:] == machine[mapping[label]], 'R01 assignment')
+    print('R01: two shuffles, one review, five unique output sets checked.')
+
+
 def compare():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--local', type=Path, help='Original packet directory, including sealed first pass')
@@ -34,6 +75,7 @@ def compare():
             'eligible_count', 'rejected_count', 'total_fee_cents', 'total_payable_cents')]
     check(Counter(tuple(r[1:]) for r in rows) == Counter(map(tuple, machine.values())), 'anonymous mismatch')
     print('Anonymous comparison passed: 25 criteria, 5 scores, 20 summary values.')
+    compare_r01(machine, local)
     if local:
         check(local.resolve().is_relative_to((ROOT / 'private').resolve()), 'use local packet')
         subprocess.run([sys.executable, '-B', str(ROOT / 'scripts/week10_blind.py'),

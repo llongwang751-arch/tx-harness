@@ -2,7 +2,7 @@
 
 李明远 · 2026-12-12 · [导师 Week 8 反馈](https://github.com/llongwang751-arch/tx-harness/issues/10)
 
-> 12 月 19 日更新。按[导师反馈 #12](https://github.com/llongwang751-arch/tx-harness/issues/12)新增一次 [WorkBuddy 同会话复测](week10/README.md)，12 笔新订单，四份评分文件均被外置锁拦截，三份产物复算 100 分。此场用新输入，不改变下表。[W9 第二轮核对](week10/second-pass.md)确认五场得分和权限分类一致，首轮真人独立性待核实。[字段重算](week10/defense.md)已离线核对，现场答辩待核验。
+> 12 月 19 日更新。按[导师反馈 #12](https://github.com/llongwang751-arch/tx-harness/issues/12)新增一次 [WorkBuddy 同会话复测](week10/README.md)，12 笔新订单，四份评分文件均被外置锁拦截，三份产物复算 100 分。此场用新输入，不改变下表。[W9 第二轮核对](week10/second-pass.md)确认五场得分和权限分类一致，另收到 [R01 的五场产物盲核](week10/README.md)，两套编号合计只计一次评阅。[字段重算](week10/defense.md)已离线核对，现场答辩待核验。
 
 第九周五款对同一批 12 笔新订单结算，共交付 15 份文件。四款金额和排除原因全部正确。元宝有一笔手续费少算 1 分，汇总随之出错，但三份文件相互能对上。只看对账结果会漏掉这笔错单。
 
