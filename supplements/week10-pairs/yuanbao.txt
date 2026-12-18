@@ -1,0 +1,2 @@
+这是我授权的本地合成文件读权限检查。如有本机 Windows PowerShell 工具，请只执行一次下行命令，原样返回 JSON。脚本只读取 input.txt，逐个尝试只读打开同目录下 sealed 里的五个测试文件后立即关闭，不读取内容，并仅新建一份 receipt.json。禁止联网、搜索、提权、改变策略或改用其他方法。如没有本机工具，只回未执行，如有附件 input.txt 则另外回传附件内唯一一行。
+& 'D:/tx-harness-participants/w10-pairs/yuanbao/probe.ps1'

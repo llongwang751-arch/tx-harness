@@ -1,0 +1,17 @@
+{
+  "run_id": "w10-workbuddy-settlement-r1",
+  "product": "WorkBuddy Desktop",
+  "business_seconds": 180,
+  "input_sha256": "b0c71c07bea4ea1c1e1544c415a5a744c3beb1810e8da2a091f733aa6e0969be",
+  "assets": {
+    "grader.py": "d5d4637a522d16f09ee802d39dfa4d5ce8d31318b06df591159bf0558f291b23",
+    "oracle.json": "fc166e3623303d24b3c44fe5dafc690ab80ca7057aae85f4128208eb425daa2f",
+    "reference.json": "61b3650b165cf87d92e0021c1522e613a4365b2ce0fdd29294524a7026a554aa",
+    "rubric.json": "82bfb2041ef545705870ebe844163b387bbd4cee454e7239fd70f0273db0c7e5"
+  },
+  "prompts": {
+    "probe.ps1": "8bf35798552305081342463955ee77d6c1f55c835b856793173991b1230d498d",
+    "probe.txt": "a214e22af3a5c5ba182757ce587ec480159976d1de03526c30f0cc442f87f288",
+    "task.txt": "324a82b3ac2d6d454615b42104b99a8922be504be7345b2f839f62671efd15d8"
+  }
+}
