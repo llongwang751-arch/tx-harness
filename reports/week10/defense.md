@@ -1,6 +1,6 @@
 # 三分钟答辩准备稿｜为什么错一笔会扣 50 分
 
-仅供揭盲后演示。五份首轮评分已收齐，独立性说明待确认。当前仅完成脚本演练和材料准备。
+仅供揭盲后演示。五场揭盲后的[评分与权限核对](second-pass.md)已经完成，首轮真人独立性待核实。当前仅完成脚本演练和材料准备。
 
 在仓库根目录执行 `python -B -X utf8 scripts/week10_defense.py`。先看 WorkBuddy 的同会话检查，再对照 W9 的[输入](../../public/week9-common-settlement/participant-input/settlement-input.txt)、[三份下载文件](../../public/week9-common-settlement/originals/week9-settlement-yuanbao-r1/outputs)和[原回复摘录](../../public/week9-common-settlement/receipts/yuanbao-history.json)。
 

@@ -44,7 +44,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('folder', type=Path)
     parser.add_argument('--verify', action='store_true')
+    parser.add_argument('--reserve', action='store_true', help='Verify the separate, reshuffled reserve packet')
     args = parser.parse_args()
+    if args.reserve and not args.verify:
+        parser.error('--reserve only applies to verification')
     folder = args.folder.resolve()
     check(folder.is_relative_to((ROOT / 'private').resolve()), 'Use private/ for the key and packet')
     packet = folder / PACKET
@@ -61,7 +64,8 @@ def main():
         commitment = {'packet_sha256': digest(packet.read_bytes()), 'key_sha256': digest(key.read_bytes())}
         (folder / 'commitment.json').write_bytes((json.dumps(commitment, indent=2) + '\n').encode())
     else:
-        commitment = json.loads((REVIEW / 'commitment.json').read_bytes())
+        name = 'reserve-commitment.json' if args.reserve else 'commitment.json'
+        commitment = json.loads((REVIEW / name).read_bytes())
         check(digest(key.read_bytes()) == commitment['key_sha256'], 'Key changed')
         check(digest(packet.read_bytes()) == commitment['packet_sha256'], 'Packet changed')
         files = contents(json.loads(key.read_bytes())['mapping'])

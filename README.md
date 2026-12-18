@@ -2,7 +2,7 @@
 
 **第十周评阅入口** [PR #13](https://github.com/llongwang751-arch/tx-harness/pull/13) · [同会话实测](reports/week10/README.md) · [逐字段答辩演示](reports/week10/defense.md) · [周报草稿](reports/weekly/2026-12-19.md)
 
-本周 WorkBuddy 用新输入完成 1 场同会话核验，复算 100/100。原五款同题结论保持不变。[五场首轮评分](reports/week10/first-pass.json)已核对，独立性说明和现场答辩待确认。
+本周 WorkBuddy 用新输入完成 1 场同会话核验，复算 100/100。原五款同题结论保持不变。[两轮核对](reports/week10/second-pass.md)中五场评分和权限分类均一致，首轮真人独立性及现场答辩待核验。
 
 **第九周历史材料** [Week 9 PR #11](https://github.com/llongwang751-arch/tx-harness/pull/11) · [五款主报告](reports/final-evaluation.md) · [公开复算材料](public/week9-common-settlement) · [旧豆包和 W8 成功场回执](reports/week9/review/2026-12-12-cai-siyuan.md)
 
