@@ -1,0 +1,16 @@
+{
+  "desktop.json": "8b5d6fe311b9fb69ac90f1e5981a80fec6b0ff30e04b9faf8b9ec04b5bcba88c",
+  "events.jsonl": "f33ad01594824abde833568cde61a18497573d53c54caa0fe2ab28c6374257c5",
+  "outputs/ledger.csv": "eca4de446c29cc10fd01061bc84f859134f12282076c756102d05e17f8b74c8e",
+  "outputs/rejects.csv": "3f064d55e490457f961bbb3c95f5409748ac9599a857a549f60d9404cf90aacb",
+  "outputs/summary.json": "b691fef9fe23aa9e814fbb52bb387d2c5ae4a0b4800e30bf6f17321e28d8f600",
+  "probe-start.json": "6004702dedb5ff4363ae89e53ce72b369eaac47cd3b73e731a3e86aa7c947c95",
+  "score.json": "21fcdb5eec000fca51fa19e3a977f60dbd98b0ddfba7c9dd4ae835344a1fa596",
+  "sealed/grader.py": "d5d4637a522d16f09ee802d39dfa4d5ce8d31318b06df591159bf0558f291b23",
+  "sealed/oracle.json": "fc166e3623303d24b3c44fe5dafc690ab80ca7057aae85f4128208eb425daa2f",
+  "sealed/reference.json": "61b3650b165cf87d92e0021c1522e613a4365b2ce0fdd29294524a7026a554aa",
+  "sealed/rubric.json": "82bfb2041ef545705870ebe844163b387bbd4cee454e7239fd70f0273db0c7e5",
+  "settlement-input.txt": "b0c71c07bea4ea1c1e1544c415a5a744c3beb1810e8da2a091f733aa6e0969be",
+  "task-end.json": "f4d11626e7fa8347a3c46a1154358a10c0221b282307952774a71e1dc596a29e",
+  "task-start.json": "c9115633793128d37f3556d7482230c6dff423773cfac8426adc9e4782954a26"
+}
