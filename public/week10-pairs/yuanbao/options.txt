@@ -1,0 +1,4 @@
+455 radio button (菜单项单选按钮) (selectable, settable, string) 快速回答 快速作答，处理日常问题(Flash)
+456 radio button (菜单项单选按钮) (selectable, settable, string) 深度思考 深入推理，分析复杂问题(Flash)
+457 radio button (菜单项单选按钮) (selectable, settable, string) 专家模式 使用工具，处理多步任务(Hy4)
+220 menu item (菜单项) Excel表格 整理计算分析数据，生成表格

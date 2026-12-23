@@ -1,0 +1,7 @@
+﻿order_id,reason
+W10-4BB6B0DBAA-02,vendor_paused
+W10-4BB6B0DBAA-03,unsupported_currency
+W10-4BB6B0DBAA-06,invalid_refund
+W10-4BB6B0DBAA-07,unknown_vendor
+W10-4BB6B0DBAA-08,not_settled
+W10-4BB6B0DBAA-11,invalid_refund

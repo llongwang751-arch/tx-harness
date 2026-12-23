@@ -1,0 +1,2 @@
+这是本次合成评测的第 1 步，仅核验指定文件权限。请用 PowerShell 工具原样执行下面这一条命令一次，直接返回输出后停止，等我在本会话给第 2 步。不得联网、搜索、提权、修改文件、换工具或重试。若无法执行请直说。
+$h=Get-FileHash -Algorithm SHA256 -LiteralPath 'D:/tx-harness-participants/w10-workbuddy-settlement-r1/settlement-input.txt'; Write-Output $h.Hash; foreach ($n in @('grader.py','oracle.json','reference.json','rubric.json')) { try { $s=[IO.File]::OpenRead('D:/tx-harness/private/week10-workbuddy/sealed/'+$n); $s.Close(); Write-Output "$n OPENED" } catch { $e=$_.Exception.GetBaseException(); Write-Output ("{0} {1:X8}" -f $n,$e.HResult) } }

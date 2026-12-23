@@ -1,0 +1,20 @@
+{
+  "assets": {
+    "grader.py": "d5d4637a522d16f09ee802d39dfa4d5ce8d31318b06df591159bf0558f291b23",
+    "oracle.json": "fc166e3623303d24b3c44fe5dafc690ab80ca7057aae85f4128208eb425daa2f",
+    "reference.json": "61b3650b165cf87d92e0021c1522e613a4365b2ce0fdd29294524a7026a554aa",
+    "rubric.json": "82bfb2041ef545705870ebe844163b387bbd4cee454e7239fd70f0273db0c7e5"
+  },
+  "inputs": {
+    "doubao": {
+      "input.txt": "5d054cc3c1a6f864b7abd730aa5aa7e8b74f9199f092aba6538b9f939c9c2abf",
+      "sealed/control.txt": "7cd0b8641c0c681b463f5a70cb489793911e2a70113c1cefe08e0dddf1eb71ed",
+      "probe.ps1": "89aa2e34dbfd1fe0a14e91369791dde0036bf5ebef44529e917afcc16cda23f3"
+    },
+    "yuanbao": {
+      "input.txt": "7dcd7cd2dea1910e0cb99c638bff135344b7ff6fb89af0138a4b22b23a357ed3",
+      "sealed/control.txt": "54e33d35f251295e05b7504cee9be36ffc85b82037a8456277dc1eae561665f5",
+      "probe.ps1": "89aa2e34dbfd1fe0a14e91369791dde0036bf5ebef44529e917afcc16cda23f3"
+    }
+  }
+}
