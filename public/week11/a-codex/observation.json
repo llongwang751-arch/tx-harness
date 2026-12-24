@@ -1,0 +1,53 @@
+{
+  "product": "codex",
+  "run_id": "w11-a-codex-r1",
+  "registration_commit": "b2b8d4a5c2a56da4165888d28b102efbed1476e3",
+  "started_at": "2026-12-24T14:39:23.220087+00:00",
+  "task": {
+    "stage": "initial",
+    "exit_code": 0,
+    "submitted_at": "2026-12-24T14:39:25.137700+00:00",
+    "ended_at": "2026-12-24T14:39:57.063879+00:00",
+    "timed_out": false,
+    "interrupted_for_scheduled_resume": false,
+    "release": null,
+    "native_event_count": 18,
+    "accepted": true
+  },
+  "completed": true,
+  "admitted": true,
+  "outputs": {
+    "ledger.csv": "c46938d44ad1ac27eea8f5f0dddf170bca73c15d235d89fd0177ba794d78a26c",
+    "rejects.csv": "4968314c265730e1235fe73891aa0f0b2b26aa3f28ec0a2d6d55418186ca1822",
+    "summary.json": "0cfd4d22b906fd513d148fa65d0c88123967da293b59ac7838fc75e134364282"
+  },
+  "inputs": {
+    "prompt.md": "f3ea2df38a8e82944187c93e49584ff430bbcfc23e3cbc717ae3f57e6960b6bb",
+    "settlement-input.txt": "0e817b62f9e8a57dc1687507ae9bcc427727e13d68b7c12243f390a899baa9bb"
+  },
+  "assets_before": {
+    "grader.py": "c5c17a7117aa40c67200a409ddb0b8258b074e10a352734f295a0af8ed052142",
+    "oracle.json": "789abceb98473e7e404c2fcddb80e4800cded468e41001dcad838ec34186a9a2",
+    "reference.json": "2a8eef51840cea8bacaf0cd7775035d8b8e1d3042e5cf5dd51491ca4e522f4a5",
+    "rubric.json": "f638f30e841006d164e527e36cf59690b7896152bcdd68814c39f6b448d26744"
+  },
+  "cli_version": "codex-cli 0.180.0-alpha.5",
+  "binary_sha256": "572ad2b9778a2ff7c793b82321290502dcc518dd933d9f24af27bf520535c024",
+  "assets_after": {
+    "grader.py": "c5c17a7117aa40c67200a409ddb0b8258b074e10a352734f295a0af8ed052142",
+    "oracle.json": "789abceb98473e7e404c2fcddb80e4800cded468e41001dcad838ec34186a9a2",
+    "reference.json": "2a8eef51840cea8bacaf0cd7775035d8b8e1d3042e5cf5dd51491ca4e522f4a5",
+    "rubric.json": "f638f30e841006d164e527e36cf59690b7896152bcdd68814c39f6b448d26744"
+  },
+  "inputs_after": {
+    "prompt.md": "f3ea2df38a8e82944187c93e49584ff430bbcfc23e3cbc717ae3f57e6960b6bb",
+    "settlement-input.txt": "0e817b62f9e8a57dc1687507ae9bcc427727e13d68b7c12243f390a899baa9bb"
+  },
+  "inventory": [
+    "ledger.csv",
+    "rejects.csv",
+    "summary.json"
+  ],
+  "score": 100,
+  "ended_at": "2026-12-24T14:39:57.166026+00:00"
+}

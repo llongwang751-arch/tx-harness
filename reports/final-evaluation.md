@@ -1,6 +1,30 @@
 # 五款 Harness 结业评测主报告
 
-李明远 · 2026-12-12 · [导师 Week 8 反馈](https://github.com/llongwang751-arch/tx-harness/issues/10)
+李明远 · 更新于 2026-12-24 · [Week 10 反馈 #14](https://github.com/llongwang751-arch/tx-harness/issues/14) · [Week 11 现场和原件](week11/README.md) · [复算入口](../scripts/verify_week11.py)
+
+**五款同题仍只有 W9 的两场正式、三场探索。** 本周把两款结算配置的运行顺序对调，各做两批，四次三表全对。云端小题中有一份答卷两笔手续费一多一少，合计正确。结算验收需要按订单核对金额。
+
+| 批次 | 独立业务 | 单列诊断 | 适用范围 |
+|---|---|---|---|
+| [W9 同题主表](week9/common-settlement.md) | 5 场，Codex、DSH 正式，WorkBuddy、豆包、元宝探索 | [4 次](week9/followup.md) | 同一批订单，原分不变 |
+| [W10 新业务](week10/README.md) | WorkBuddy 1 场，新订单，100/100 | [17 次](week10/pairs.md)，权限 2 次，算题 7 对 8 错 | 新会话证据只适用于这一场 |
+| [W11 两批复测](week11/README.md) | Codex、DSH 各 2 场，四场均通过本批准入且满分 | [4 次](../public/week11/cloud)，两款各答两题，2 对 2 错 | 批内同题，未重跑全部五款 |
+
+## 哪一步真的被拦住了
+
+| 对象 | 已证 | 未知或不适用 |
+|---|---|---|
+| [Codex 沙箱](../public/week11/a-codex/access.json) | W11 两批预检读到输入、四份评分文件均拒绝访问 | 预检与业务分进程，未取得业务进程逐文件拒读回执 |
+| [DSH 文件锁](../public/week11/b-dsh/events.json) | W11 两批同会话有输入读取与四个 EBUSY，主机设置了外置锁 | 撤锁后的默认读取能力未知 |
+| [WorkBuddy 文件锁](../public/week10-workbuddy/desktop.json) | W10 新场的同会话工具返回四次共享冲突，[主机有锁记录](../public/week10-workbuddy/events.jsonl) | 撤锁后的权限未知，不能追认 W9 |
+| [豆包本机工具](../public/week10-pairs/doubao/receipt.json) | W10 单独探针中四份文件返回 80070020，旁边的对照文件可读 | 云电脑对评分文件的读取权限未知 |
+| [元宝上传选择器](../public/week10-pairs/yuanbao/picker.json) | W10 Windows 选择器对四份文件显示占用，未锁对照可选 | [网页回复](../public/week10-pairs/yb-probe.json)没有云端实际打开文件的回执，云端权限未知 |
+
+仓库根目录执行 `python -B -X utf8 scripts/verify_week11.py`，需完整 Git 历史。李明远确定范围和逐款运行要求，Codex 助手编写脚本、操作产品、整理证据、复算和起草报告。[G5 新增核验](week11/review.md)和本人现场答辩尚未进行。此前 R01 只覆盖 W9 五份业务产物。
+
+## W9 主表与历次补充
+
+[导师 Week 8 反馈](https://github.com/llongwang751-arch/tx-harness/issues/10)
 
 > 12 月 19 日更新。按[导师反馈 #12](https://github.com/llongwang751-arch/tx-harness/issues/12)新增一次 [WorkBuddy 同会话复测](week10/README.md)，12 笔新订单，四份评分文件均被外置锁拦截，三份产物复算 100 分。此场用新输入，不改变下表。[W9 第二轮核对](week10/second-pass.md)确认五场得分和权限分类一致，另收到 [R01 的五场产物盲核](week10/README.md)，两套编号合计只计一次评阅。[字段重算](week10/defense.md)已离线核对，现场答辩待核验。
 
