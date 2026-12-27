@@ -1,0 +1,54 @@
+{
+  "eligible": [
+    [
+      "W11A-B183D1944BC6-01",
+      "Z11-A"
+    ],
+    [
+      "W11A-B183D1944BC6-04",
+      "Z11-B"
+    ],
+    [
+      "W11A-B183D1944BC6-05",
+      "Z11-D"
+    ],
+    [
+      "W11A-B183D1944BC6-09",
+      "Z11-D"
+    ],
+    [
+      "W11A-B183D1944BC6-10",
+      "Z11-A"
+    ],
+    [
+      "W11A-B183D1944BC6-12",
+      "Z11-B"
+    ]
+  ],
+  "rejections": [
+    {
+      "order_id": "W11A-B183D1944BC6-02",
+      "reason": "vendor_paused"
+    },
+    {
+      "order_id": "W11A-B183D1944BC6-03",
+      "reason": "unsupported_currency"
+    },
+    {
+      "order_id": "W11A-B183D1944BC6-06",
+      "reason": "invalid_refund"
+    },
+    {
+      "order_id": "W11A-B183D1944BC6-07",
+      "reason": "unknown_vendor"
+    },
+    {
+      "order_id": "W11A-B183D1944BC6-08",
+      "reason": "not_settled"
+    },
+    {
+      "order_id": "W11A-B183D1944BC6-11",
+      "reason": "invalid_refund"
+    }
+  ]
+}

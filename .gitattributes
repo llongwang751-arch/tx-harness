@@ -25,3 +25,7 @@ public/week9-common-settlement/codex-access.stdout.jsonl -text whitespace=cr-at-
 public/week9-common-settlement/originals/*/outputs/* whitespace=cr-at-eol
 public/week9-common-settlement/receipts/* whitespace=cr-at-eol
 public/week10-workbuddy/outputs/* whitespace=cr-at-eol
+public/week11/*/outputs/* whitespace=cr-at-eol
+public/week11/*/access.stdout.jsonl -text whitespace=cr-at-eol
+public/week11/*/observation.json whitespace=cr-at-eol
+public/week11/*/score.json whitespace=cr-at-eol

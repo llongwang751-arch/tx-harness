@@ -1,0 +1,7 @@
+order_id,reason
+W11A-B183D1944BC6-02,vendor_paused
+W11A-B183D1944BC6-03,unsupported_currency
+W11A-B183D1944BC6-06,invalid_refund
+W11A-B183D1944BC6-07,unknown_vendor
+W11A-B183D1944BC6-08,not_settled
+W11A-B183D1944BC6-11,invalid_refund

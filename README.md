@@ -1,8 +1,12 @@
 # 五款 Harness 竞品评测
 
+**第十一周评阅入口** [PR #15](https://github.com/llongwang751-arch/tx-harness/pull/15) · [五款主报告](reports/final-evaluation.md) · [四场结算及四次小题](reports/week11/README.md) · [一键复算](scripts/verify_week11.py) · [周报草稿](reports/weekly/2026-12-26.md)
+
+Codex 和 DSH 各测两批订单，四场结算均为满分。另有一份云端答卷，两笔手续费一多一少，合计刚好正确。W9 五款同题仍为两场正式、三场探索。W11 独立复核及本人答辩尚未进行。
+
 **第十周评阅入口** [PR #13](https://github.com/llongwang751-arch/tx-harness/pull/13) · [同会话实测](reports/week10/README.md) · [逐字段答辩演示](reports/week10/defense.md) · [周报草稿](reports/weekly/2026-12-19.md)
 
-本周 WorkBuddy 用新输入完成 1 场同会话核验，复算 100/100。原五款同题结论保持不变。已收到 [R01 的五场盲核结果](reports/week10/README.md)，与机器判分一致。揭盲后的权限意见和现场答辩待补。
+第十周 WorkBuddy 用新输入完成 1 场同会话核验，复算 100/100。原五款同题结论保持不变。已收到 [R01 的五场盲核结果](reports/week10/README.md)，与机器判分一致。揭盲后的权限意见和现场答辩待补。
 
 **第九周历史材料** [Week 9 PR #11](https://github.com/llongwang751-arch/tx-harness/pull/11) · [五款主报告](reports/final-evaluation.md) · [公开复算材料](public/week9-common-settlement) · [旧豆包和 W8 成功场回执](reports/week9/review/2026-12-12-cai-siyuan.md)
 
